@@ -1,6 +1,6 @@
 Welcome to the ReferenceTokenExchange wiki!
 
-This wiki is used to document the process for installing and configuring the ReferenceTokenExchange middleware. To complete an installation and configuration begin by reviewing the [Installing & Configuring](https://github.com/clawrenceks/ReferenceTokenExchange/wiki/1-Installing-&-Configuring) steps.
+This wiki is used to document the process for installing and configuring the ReferenceTokenExchange middleware. To complete the installation and configuration begin by reviewing the [Installing & Configuring](https://github.com/clawrenceks/ReferenceTokenExchange/wiki/1-Installing-&-Configuring) steps.
 
 The ReferenceTokenExchange middleware has built in support for in memory caching. Adding caching support to your configuration is recommended and can be enabled by following the steps at [Adding Caching](https://github.com/clawrenceks/ReferenceTokenExchange/wiki/2-Adding-Caching).
 
