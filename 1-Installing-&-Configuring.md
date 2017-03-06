@@ -14,7 +14,7 @@ The Identity Server client that you setup for the microservices gateway must be 
 
 Information on Extension Grants within Identity Server is covered [here](http://docs.identityserver.io/en/release/topics/extension_grants.html) in the documentation.
 
-Finally - there are assumed prerequisites of an actual client application which will call the microservices gateway, an API which is the microservices gateway and also downstream services that will be called by the microservices gateway, which require the JWT returned as part of the ReferenceTokenExchange to be present. Other than detailing the configuration of ReferenceTokenExchange in the microservices gateway and how the JWT is made available for calls to downstream services, these applications will not be covered in this documentation.
+Finally - there are assumed prerequisites of an actual client application which will call the microservices gateway, an API which is the microservices gateway and also downstream services that will be called by the microservices gateway, which require the JWT returned as part of the ReferenceTokenExchange for authorization. Other than detailing the configuration of ReferenceTokenExchange in the microservices gateway and how the JWT is made available for calls to downstream services, these applications will not be covered in this documentation.
 
 ### **Installing ReferenceTokenExchange**
 
@@ -22,7 +22,7 @@ The ReferenceTokenExchange middleware is available as a NuGet package, installin
 
 ### **Configuring the ReferenceTokenExchange Middleware**
 
-On the relevant NuGet package has been added to your project it must be added into your ASP.NET Core pipeline, this is achieved by completing the steps below.
+Once the relevant NuGet package has been added to your project it must be added into your ASP.NET Core pipeline, this is achieved by completing the steps below.
 
 **Adding the ReferenceTokenExchange services**
 
