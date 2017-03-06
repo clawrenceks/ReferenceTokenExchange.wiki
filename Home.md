@@ -1,4 +1,4 @@
-Welcome to the ReferenceTokenExchange wiki! This wiki is used to document the process for installing and configuring the ReferenceTokenExchange middleware.  For an overview of the use case for ReferenceTokenExchange please review the [Read Me](https://github.com/clawrenceks/ReferenceTokenExchange).
+Welcome to the ReferenceTokenExchange wiki! This wiki is used to document the process for installing and configuring the ReferenceTokenExchange middleware.  For an overview of the use case for ReferenceTokenExchange please review the repository [Read Me](https://github.com/clawrenceks/ReferenceTokenExchange).
 
 To complete the installation and configuration begin by reviewing the [Installing & Configuring](https://github.com/clawrenceks/ReferenceTokenExchange/wiki/1-Installing-&-Configuring) steps.
 
