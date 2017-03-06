@@ -6,7 +6,7 @@ In order to use the ReferenceTokenExchange middleware there are a number of Iden
 
 2) An Identity Server resource for the microservices gateway API.
 
-The configuration of the above Identity Server elements is covered by the quickstats of the Identity Server documentation, available [here](http://docs.identityserver.io/en/release/).
+The configuration of the above Identity Server elements is covered by the quickstarts of the Identity Server documentation, available [here](http://docs.identityserver.io/en/release/).
 
 3) An Identity Server client for the microservice gateway API - it is the gateway client credentials which will be used to perform the exchange of the Reference Token for a JWT with Identity Server.
 
