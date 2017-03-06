@@ -6,4 +6,4 @@ The ReferenceTokenExchange middleware has built in support for in memory caching
 
 Finally, the ReferenceTokenExchange middleware allows for the implementation of a custom caching provider. Details on adding your own caching provider if you wish to do so can be found [here](https://github.com/clawrenceks/ReferenceTokenExchange/wiki/3-Custom-Cache-Providers).
 
-If there are any questions on the configuration or use of the ReferenceTokenExchange middleware that are not answered by the documentation, please create an issue in the GitHub repository tagged as question.
+If there are any questions on the configuration or use of the ReferenceTokenExchange middleware that are not answered by the documentation, please [create an issue](https://github.com/clawrenceks/ReferenceTokenExchange/issues) in the GitHub repository tagged as question.
