@@ -12,7 +12,7 @@ The configuration of the above Identity Server elements is covered by the quick 
 
 The Identity Server client that you setup for the microservices gateway must be setup with an Identity Server Extension Grant type, this ensures that the gateway has the correct permissions to perform the delegation when the ReferenceTokenExchange middleware is configured.
 
-Information on Extension Grants within Identity Server is covered [here](http://docs.identityserver.io/en/release/) in the documentation.
+Information on Extension Grants within Identity Server is covered [here](http://docs.identityserver.io/en/release/topics/extension_grants.html) in the documentation.
 
 Finally - there are assumed prerequisites of an actual client application which will call the microservices gateway, an API which is the microservices gateway and also downstream services that will be called by the microservices gateway, which require the JWT returned as part of the ReferenceTokenExchange to be present. Other than detailing the configuration of ReferenceTokenExchange in the microservices gateway and how the JWT is made available for calls to downstream services, these applications will not be covered in this documentation.
 
