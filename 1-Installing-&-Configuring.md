@@ -18,8 +18,45 @@ Finally - there are assumed prerequisites of an actual client application which 
 
 ### **Installing ReferenceTokenExchange**
 
-Content here will describe adding the NuGet package.
+The ReferenceTokenExchange middleware is available as a NuGet package, installing the middleware is as simple as adding the NuGet package Clawrenceks.Middleware.ReferenceTokenExchange to your project.
 
 ### **Configuring the ReferenceTokenExchange Middleware**
 
-Content here will describe configuring the ReferenceTokenExchange middleware.
+On the relevant NuGet package has been added to your project it must be added into your ASP.NET Core pipeline, this is achieved by completing the steps below.
+
+**Adding the ReferenceTokenExchange services**
+
+The first step in configuring the ReferenceTokenExchange middleware is to add the relevant services to the ASP.NET Core Dependency Injection system. An Extension Method is provided to handle this, simply add the following to the ConfigureServices method within your project. The ReferenceTokenExchange configuration sits within the Clawrenceks.ReferenceTokenExchange.Configuration namespace, so a using statement should be added for this.
+
+    services.AddReferenceTokenExchange();
+
+**Configuring ReferenceTokenExchange**
+
+Once the ReferenceTokenExchange middleware has been added to the dependency injection system it must then be added into the HTTP request pipeline.  The order in which the ReferenceTokenExchange middleware is added into the request pipeline is important, it must be added **_after_** the IdentityServerAuthentication middleware and **_before_** the ASP.NET Core MVC middleware
+
+An Extension Method named UseReferenceTokenExchange is made available to add ReferenceTokenExchange into the HTTP request pipeline, this Extension Method requires a ReferenceTokenExchangeOptions object to be passed in as part of the configuration.  An example HTTP request pipeline including the ReferenceTokenExchange middleware can be seen below, the intended values for each of the ReferenceTokenExchangeOptions properties are detailed beneath the code snippet.
+
+    public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
+    {
+        loggerFactory.AddConsole();
+
+        app.UseIdentityServerAuthentication(options);
+
+        app.UseReferenceTokenExchange(new ReferenceTokenExchangeOptions
+        {
+            IdentityServerRootUrl = "https://localhost:5000",
+            DelegationTokenHeaderName = "DelegationToken",
+            ClientId = "apigateway",
+            ClientSecret = "secret",
+            GrantType = "delegation",
+            Scope = "ExampleScope"
+        });
+
+        app.UseMvc();
+    }
+
+
+fhjksdhfjskdfhjksdfs
+
+
+
