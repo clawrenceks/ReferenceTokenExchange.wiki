@@ -8,13 +8,13 @@ When caching is enabled the ReferenceTokenExchange middleware will first check t
 
 ### **Enabling In Memory Caching**
 
-In Memory Caching for ReferenceTokenExchange is enabled using the AddInMemoryCache Extension Method for the ReferenceTokenExchange services registered inside of the ConfigureServices method of your project.  An example which uses the Extension Method to add caching can be seen below.
+In Memory Caching for ReferenceTokenExchange is enabled using the AddCaching Extension Method for the ReferenceTokenExchange services registered inside of the ConfigureServices method of your project.  An example which uses the Extension Method to add caching can be seen below.
 
         public void ConfigureServices(IServiceCollection services)
         {
             services.AddMvc();
             services.AddReferenceTokenExchange()
-                .AddInMemoryCache();
+                .AddCaching();
         }
  
 Once caching is enabled the first request into the microservices gateway for a given Reference Token will perform an online operation with the Identity Server instance, adding the JWT returned into the in memory cache.  Subsequent requests will be satisfied by the cache.  The ReferenceTokenExchange middleware logs generated as part of the HTTP request pipeline will indicate when a request is satisfied by the cache, or when a request is satisfied by a call into Identity Server.
